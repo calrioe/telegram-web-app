@@ -1,0 +1,29 @@
+{
+    "token": "",
+    "prefix": ">",
+    "tatum_api_key": "",
+    "ltc_format": "ltc",
+    "address_format": "legacy",
+    "state": "PLAYING",
+    "name": "BOOBS",
+    "details": "playing with be",
+    "payment": {
+        "notify": true,
+        "webhook": ""
+    },
+    "buttons": [
+        {
+            "text": "buy",
+            "url": "https://selfbot.in"
+        },
+        {
+            "text": "buy",
+            "url": "https://selfbot.in"
+        }
+    ],
+    "largeImageUrl": "",
+    "html": {
+        "port": 6969,
+        "ip": "your ip > make sure to open the port"
+    }
+}
